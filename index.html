@@ -3760,7 +3760,7 @@ function pnStart() {
  pnReady=true;
  pnInit(data);
 }
-if (true) { // NBA GÖT: standalone file, data lives in seed-data
+if (location.protocol==='file:') { // NBA GÖT: lokal nur eingebettete Daten; auf nbagoet.github.io live aus journal-data.json
  syncState='offline';
  renderSyncStatus();
  pnStart();
