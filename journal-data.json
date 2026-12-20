@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-20T12:17:52.000Z",
+  "publicUpdatedAt": "2026-12-20T15:18:22.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1142,6 +1142,45 @@
         "ru": "Чуть-чуть не хватило! Ривз в победе «Лейкерс» в Денвере 114:106 набрал 27 очков, 4 подбора и 8 передач – 39 PRA за 36 минут, 8 из 21 с игры (4 трёхочковых) и 7 из 9 штрафных. До твоего тотала больше 40,5 не хватило 1,5, а линию GÖT 38,5 он перекрыл на 0,5. Расчёт на Ривза как главную опцию без Дончича оправдался, ставку погубила линия на 2 очка тяжелее.",
         "es": "¡Por poco! Reaves firmó 27 puntos, 4 rebotes y 8 asistencias en la victoria 114-106 de los Lakers en Denver – 39 PRA en 36 minutos, con 8 de 21 en tiros de campo (4 triples) y 7 de 9 en libres. A tu over 40,5 le faltó 1,5, mientras que superó la línea de GÖT de 38,5 por 0,5. La lectura de Reaves como opción principal sin Doncic funcionó; lo que costó el boleto fue la línea 2 puntos más exigente."
       }
+    },
+    {
+      "player": "Aday Mara",
+      "teamCode": "",
+      "matchup": "OKC @ ATL",
+      "market": "Punkte + Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 22.5,
+      "status": "open",
+      "tipoffCET": "2026-12-21T01:00",
+      "preview": "GÖT: Over 22,5 Punkte + Rebounds + Assists zu 1,89.",
+      "id": 23,
+      "date": "2026-12-20",
+      "book": "Bankonbet",
+      "stake": 25.0,
+      "odds": 1.85,
+      "expert": {
+        "odds": 1.89,
+        "stakeLabel": "1u (Normal Stake)",
+        "books": [],
+        "postedTipoff": "",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Aday Mara",
+            "teamCode": "",
+            "matchup": "OKC @ ATL",
+            "market": "Punkte + Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 22.5,
+            "status": "open",
+            "tipoffCET": "2026-12-21T01:00",
+            "preview": "GÖT: Over 22,5 Punkte + Rebounds + Assists zu 1,89."
+          }
+        ]
+      },
+      "actual": null
     }
   ],
   "openByDate": {},
