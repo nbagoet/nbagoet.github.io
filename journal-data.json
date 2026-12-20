@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-20T15:18:22.000Z",
+  "publicUpdatedAt": "2026-12-20T15:36:49.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1177,6 +1177,45 @@
             "status": "open",
             "tipoffCET": "2026-12-21T01:00",
             "preview": "GÖT: Over 22,5 Punkte + Rebounds + Assists zu 1,89."
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Jared McCain",
+      "teamCode": "",
+      "matchup": "OKC @ ATL",
+      "market": "Punkte + Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 21.5,
+      "status": "open",
+      "tipoffCET": "2026-12-21T01:00",
+      "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89.",
+      "id": 24,
+      "date": "2026-12-20",
+      "book": "Cryptorino",
+      "stake": 21.63,
+      "odds": 1.82,
+      "expert": {
+        "odds": 1.89,
+        "stakeLabel": "1u (Normal Stake)",
+        "books": [],
+        "postedTipoff": "",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Jared McCain",
+            "teamCode": "",
+            "matchup": "OKC @ ATL",
+            "market": "Punkte + Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 21.5,
+            "status": "open",
+            "tipoffCET": "2026-12-21T01:00",
+            "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89."
           }
         ]
       },
