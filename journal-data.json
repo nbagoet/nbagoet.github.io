@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-20T01:56:42.000Z",
+  "publicUpdatedAt": "2026-12-20T12:17:52.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1096,7 +1096,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 40.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-20T03:00",
       "preview": "GÖT: Over 38,5 Punkte + Rebounds + Assists zu 1,87. Du spielst 41+ (Über 40,5) zu 1,91 bei 22bet, also 2 Punkte schwerer.",
       "id": 22,
@@ -1109,7 +1109,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Austin Reaves",
@@ -1119,11 +1119,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 38.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-20T03:00",
-            "preview": ""
+            "preview": "",
+            "actual": 39,
+            "pts": 27,
+            "reb": 4,
+            "ast": 8,
+            "boxScore": "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets"
           }
         ]
+      },
+      "actual": 39,
+      "pts": 27,
+      "reb": 4,
+      "ast": 8,
+      "minutes": "36",
+      "boxScore": "https://www.espn.com/nba/game/_/gameId/401910148/lakers-nuggets",
+      "note": "Knapp vorbei! Reaves legt beim 114:106-Sieg der Lakers in Denver 27 Punkte, 4 Rebounds und 8 Assists auf – 39 PRA in 36 Minuten, bei 8 von 21 aus dem Feld (4 Dreier) und 7 von 9 Freiwürfen. Für dein Über 40,5 fehlen 1,5, die GÖT-Line 38,5 übertrifft er dagegen um 0,5. Der Read mit Reaves als Hauptoption ohne Doncic ging auf, gekostet hat den Schein die 2 Punkte schwerere Line.",
+      "noteTranslations": {
+        "en": "Just short! Reaves put up 27 points, 4 rebounds and 8 assists in the Lakers' 114-106 win in Denver – 39 PRA in 36 minutes, shooting 8 of 21 from the field (4 threes) and 7 of 9 at the line. Your over 40.5 missed by 1.5, while he cleared GÖT's 38.5 line by 0.5. The read on Reaves as the lead option without Doncic worked; the line 2 points tougher is what cost the ticket.",
+        "ru": "Чуть-чуть не хватило! Ривз в победе «Лейкерс» в Денвере 114:106 набрал 27 очков, 4 подбора и 8 передач – 39 PRA за 36 минут, 8 из 21 с игры (4 трёхочковых) и 7 из 9 штрафных. До твоего тотала больше 40,5 не хватило 1,5, а линию GÖT 38,5 он перекрыл на 0,5. Расчёт на Ривза как главную опцию без Дончича оправдался, ставку погубила линия на 2 очка тяжелее.",
+        "es": "¡Por poco! Reaves firmó 27 puntos, 4 rebotes y 8 asistencias en la victoria 114-106 de los Lakers en Denver – 39 PRA en 36 minutos, con 8 de 21 en tiros de campo (4 triples) y 7 de 9 en libres. A tu over 40,5 le faltó 1,5, mientras que superó la línea de GÖT de 38,5 por 0,5. La lectura de Reaves como opción principal sin Doncic funcionó; lo que costó el boleto fue la línea 2 puntos más exigente."
       }
     }
   ],
