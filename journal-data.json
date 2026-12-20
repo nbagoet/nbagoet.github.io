@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-20T15:36:49.000Z",
+  "publicUpdatedAt": "2026-12-20T15:39:05.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1216,6 +1216,45 @@
             "status": "open",
             "tipoffCET": "2026-12-21T01:00",
             "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89."
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Shai Gilgeous-Alexander",
+      "teamCode": "",
+      "matchup": "OKC @ ATL",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 30.5,
+      "status": "open",
+      "tipoffCET": "2026-12-21T01:00",
+      "preview": "GÖT: Over 29,5 Punkte zu 1,73.",
+      "id": 25,
+      "date": "2026-12-20",
+      "book": "Bankonbet",
+      "stake": 25.0,
+      "odds": 29.5,
+      "expert": {
+        "odds": 1.73,
+        "stakeLabel": "1u (Normal Stake)",
+        "books": [],
+        "postedTipoff": "",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Shai Gilgeous-Alexander",
+            "teamCode": "",
+            "matchup": "OKC @ ATL",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 29.5,
+            "status": "open",
+            "tipoffCET": "2026-12-21T01:00",
+            "preview": "GÖT: Over 29,5 Punkte zu 1,73."
           }
         ]
       },
