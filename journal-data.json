@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-20T16:08:04.000Z",
+  "publicUpdatedAt": "2026-12-21T06:49:07.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1151,7 +1151,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 22.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-21T01:00",
       "preview": "GÖT: Over 22,5 Punkte + Rebounds + Assists zu 1,89.",
       "id": 23,
@@ -1164,7 +1164,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Aday Mara",
@@ -1174,13 +1174,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 22.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-21T01:00",
-            "preview": "GÖT: Over 22,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 22,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 21,
+            "pts": 12,
+            "reb": 7,
+            "ast": 2,
+            "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/"
           }
         ]
       },
-      "actual": null
+      "actual": 21,
+      "pts": 12,
+      "reb": 7,
+      "ast": 2,
+      "minutes": "24:41",
+      "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/",
+      "note": "Knapp daneben! Mara kommt beim 120:110-Sieg von OKC in Atlanta von der Bank auf 24:41 Minuten und sammelt 12 Punkte, 7 Rebounds und 2 Assists – 21 PRA. Für das Over 22,5 (auch GÖT-Line 22,5) fehlten 1,5, nötig wären 23 gewesen. Aus dem Feld traf er 6 von 13. Mit Hartenstein bei 16 Rebounds in 29:49 Minuten blieb für Mara weniger an den Brettern übrig – das liegt nahe, ist aber nicht belegt.",
+      "noteTranslations": {
+        "en": "Just missed! Mara came off the bench for 24:41 in OKC's 120-110 win in Atlanta and posted 12 points, 7 rebounds and 2 assists – 21 PRA. The over 22.5 (GÖT line also 22.5) missed by 1.5; 23 were needed. He shot 6 of 13 from the field. With Hartenstein grabbing 16 rebounds in 29:49, there was less on the glass for Mara – plausible, but not documented.",
+        "ru": "Чуть мимо! Мара вышел со скамейки в победе «Оклахомы» в Атланте 120:110, провёл 24:41 и набрал 12 очков, 7 подборов и 2 передачи – 21 PRA. До тотала больше 22,5 (линия GÖT тоже 22,5) не хватило 1,5, нужно было 23. С игры он реализовал 6 из 13. Хартенштайн собрал 16 подборов за 29:49, и Маре под щитами досталось меньше – вероятно, но не подтверждено.",
+        "es": "¡Por poco! Mara salió del banquillo y jugó 24:41 en el 120-110 de OKC en Atlanta, con 12 puntos, 7 rebotes y 2 asistencias – 21 PRA. Al over 22,5 (línea GÖT también 22,5) le faltó 1,5; hacían falta 23. Tiró 6 de 13 de campo. Con Hartenstein capturando 16 rebotes en 29:49 quedó menos para Mara en la pintura – probable, pero no comprobado."
+      }
     },
     {
       "player": "Jared McCain",
@@ -1190,7 +1206,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 21.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-21T01:00",
       "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89.",
       "id": 24,
@@ -1203,7 +1219,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Jared McCain",
@@ -1213,13 +1229,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 21.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-21T01:00",
-            "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 28,
+            "pts": 25,
+            "reb": 2,
+            "ast": 1,
+            "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/"
           }
         ]
       },
-      "actual": null
+      "actual": 28,
+      "pts": 25,
+      "reb": 2,
+      "ast": 1,
+      "minutes": "30:27",
+      "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/",
+      "note": "Volltreffer von draußen! McCain startet beim 120:110-Sieg von OKC in Atlanta, spielt 30:27 Minuten und legt 25 Punkte, 2 Rebounds und 1 Assist auf – 28 PRA. Fast alles kam über die Punkte: 8 von 12 aus dem Feld, 5 von 8 Dreiern, 4 von 6 Freiwürfen. Das sind 6,5 über dem Over 21,5 (auch GÖT-Line 21,5).",
+      "noteTranslations": {
+        "en": "Bullseye from outside! McCain started in OKC's 120-110 win in Atlanta, played 30:27 and put up 25 points, 2 rebounds and 1 assist – 28 PRA. Nearly all of it came from scoring: 8 of 12 from the field, 5 of 8 from three, 4 of 6 at the line. That is 6.5 over the over 21.5 (GÖT line also 21.5).",
+        "ru": "Точно в цель из-за дуги! Маккейн вышел в старте в победе «Оклахомы» в Атланте 120:110, провёл 30:27 и набрал 25 очков, 2 подбора и 1 передачу – 28 PRA. Почти всё – за счёт очков: 8 из 12 с игры, 5 из 8 трёхочковых, 4 из 6 штрафных. Это на 6,5 больше тотала 21,5 (линия GÖT тоже 21,5).",
+        "es": "¡Diana desde fuera! McCain fue titular en el 120-110 de OKC en Atlanta, jugó 30:27 y firmó 25 puntos, 2 rebotes y 1 asistencia – 28 PRA. Casi todo llegó anotando: 8 de 12 de campo, 5 de 8 en triples, 4 de 6 en libres. Son 6,5 por encima del over 21,5 (línea GÖT también 21,5)."
+      }
     },
     {
       "player": "Shai Gilgeous-Alexander",
@@ -1229,7 +1261,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 30.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-21T01:00",
       "preview": "GÖT: Over 29,5 Punkte zu 1,73.",
       "id": 25,
@@ -1242,7 +1274,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Shai Gilgeous-Alexander",
@@ -1252,13 +1284,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 29.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-21T01:00",
-            "preview": "GÖT: Over 29,5 Punkte zu 1,73."
+            "preview": "GÖT: Over 29,5 Punkte zu 1,73.",
+            "actual": 34,
+            "pts": 34,
+            "reb": 6,
+            "ast": 6,
+            "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/"
           }
         ]
       },
-      "actual": null
+      "actual": 34,
+      "pts": 34,
+      "reb": 6,
+      "ast": 6,
+      "minutes": "37:55",
+      "boxScore": "https://digestsports.com/nba/games/thunder-vs-hawks-2026-12-20/",
+      "note": "Auch die schwerere Line hält! Shai legt beim 120:110-Sieg von OKC in Atlanta 34 Punkte in 37:55 Minuten auf, bei 12 von 25 aus dem Feld und 10 von 10 Freiwürfen, ohne Dreier (0 von 2). Das sind 3,5 über deinem Over 30,5 und 4,5 über der GÖT-Line 29,5. Dazu 6 Rebounds und 6 Assists.",
+      "noteTranslations": {
+        "en": "The tougher line holds too! Shai scored 34 points in 37:55 in OKC's 120-110 win in Atlanta, on 12 of 25 from the field and 10 of 10 at the line, with no threes (0 of 2). That is 3.5 over your over 30.5 and 4.5 over the GÖT line of 29.5. He added 6 rebounds and 6 assists.",
+        "ru": "Выдержала и более тяжёлая линия! Шай набрал 34 очка за 37:55 в победе «Оклахомы» в Атланте 120:110 – 12 из 25 с игры и 10 из 10 штрафных, без трёхочковых (0 из 2). Это на 3,5 больше твоего тотала 30,5 и на 4,5 больше линии GÖT 29,5. Плюс 6 подборов и 6 передач.",
+        "es": "¡También aguanta la línea más exigente! Shai anotó 34 puntos en 37:55 en el 120-110 de OKC en Atlanta, con 12 de 25 de campo y 10 de 10 en libres, sin triples (0 de 2). Son 3,5 por encima de tu over 30,5 y 4,5 sobre la línea GÖT de 29,5. Sumó además 6 rebotes y 6 asistencias."
+      }
     }
   ],
   "openByDate": {},
