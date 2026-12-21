@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-21T06:49:07.000Z",
+  "publicUpdatedAt": "2026-12-21T13:41:37.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1307,6 +1307,45 @@
         "ru": "Выдержала и более тяжёлая линия! Шай набрал 34 очка за 37:55 в победе «Оклахомы» в Атланте 120:110 – 12 из 25 с игры и 10 из 10 штрафных, без трёхочковых (0 из 2). Это на 3,5 больше твоего тотала 30,5 и на 4,5 больше линии GÖT 29,5. Плюс 6 подборов и 6 передач.",
         "es": "¡También aguanta la línea más exigente! Shai anotó 34 puntos en 37:55 en el 120-110 de OKC en Atlanta, con 12 de 25 de campo y 10 de 10 en libres, sin triples (0 de 2). Son 3,5 por encima de tu over 30,5 y 4,5 sobre la línea GÖT de 29,5. Sumó además 6 rebotes y 6 asistencias."
       }
+    },
+    {
+      "player": "Wendell Carter Jr.",
+      "teamCode": "",
+      "matchup": "SAC @ ORL",
+      "market": "Rebounds",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 8.5,
+      "status": "open",
+      "tipoffCET": "2026-12-22T01:00",
+      "preview": "GÖT: Over 8,5 Rebounds zu 1,89.",
+      "id": 26,
+      "date": "2026-12-21",
+      "book": "Cryptorino",
+      "stake": 21.63,
+      "odds": 1.83,
+      "expert": {
+        "odds": 1.89,
+        "stakeLabel": "1u (Normal Stake)",
+        "books": [],
+        "postedTipoff": "",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Wendell Carter Jr.",
+            "teamCode": "",
+            "matchup": "SAC @ ORL",
+            "market": "Rebounds",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 8.5,
+            "status": "open",
+            "tipoffCET": "2026-12-22T01:00",
+            "preview": "GÖT: Over 8,5 Rebounds zu 1,89."
+          }
+        ]
+      },
+      "actual": null
     }
   ],
   "openByDate": {},
