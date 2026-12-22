@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-21T22:35:22.000Z",
+  "publicUpdatedAt": "2026-12-22T00:06:02.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1463,6 +1463,84 @@
         ]
       },
       "actual": null
+    },
+    {
+      "player": "Julius Randle",
+      "teamCode": "BKN",
+      "matchup": "POR @ BKN",
+      "market": "Punkte + Rebounds + Assists",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 33.5,
+      "status": "open",
+      "tipoffCET": "2026-12-22T01:30",
+      "preview": "GÖT: Over 33,5 Punkte + Rebounds + Assists zu 2,00.",
+      "id": 30,
+      "date": "2026-12-21",
+      "book": "22bet",
+      "stake": 25.0,
+      "odds": 2.0,
+      "expert": {
+        "odds": 2.0,
+        "stakeLabel": "1u (Normal Stake)",
+        "books": [],
+        "postedTipoff": "",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Julius Randle",
+            "teamCode": "BKN",
+            "matchup": "POR @ BKN",
+            "market": "Punkte + Rebounds + Assists",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 33.5,
+            "status": "open",
+            "tipoffCET": "2026-12-22T01:30",
+            "preview": "GÖT: Over 33,5 Punkte + Rebounds + Assists zu 2,00."
+          }
+        ]
+      },
+      "actual": null
+    },
+    {
+      "player": "Julian Champagnie",
+      "teamCode": "SAS",
+      "matchup": "MIL @ SAS",
+      "market": "Punkte",
+      "sport": "NBA",
+      "operator": "Over",
+      "line": 9.5,
+      "status": "open",
+      "tipoffCET": "2026-12-22T02:00",
+      "preview": "GÖT: Over 9,5 Punkte zu 1,59.",
+      "id": 31,
+      "date": "2026-12-21",
+      "book": "22bet",
+      "stake": 30.0,
+      "odds": 1.588,
+      "expert": {
+        "odds": 1.59,
+        "stakeLabel": "1u (Normal Stake)",
+        "books": [],
+        "postedTipoff": "",
+        "status": "open",
+        "legs": [
+          {
+            "player": "Julian Champagnie",
+            "teamCode": "SAS",
+            "matchup": "MIL @ SAS",
+            "market": "Punkte",
+            "sport": "NBA",
+            "operator": "Over",
+            "line": 9.5,
+            "status": "open",
+            "tipoffCET": "2026-12-22T02:00",
+            "preview": "GÖT: Over 9,5 Punkte zu 1,59."
+          }
+        ]
+      },
+      "actual": null
     }
   ],
   "openByDate": {},
@@ -1494,7 +1572,8 @@
     "Wendell Carter Jr.": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628976.png",
     "Karl-Anthony Towns": "https://cdn.nba.com/headshots/nba/latest/1040x760/1626157.png",
     "Mikal Bridges": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628969.png",
-    "OG Anunoby": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628384.png"
+    "OG Anunoby": "https://cdn.nba.com/headshots/nba/latest/1040x760/1628384.png",
+    "Julian Champagnie": "https://cdn.nba.com/headshots/nba/latest/1040x760/1630577.png"
   },
   "gameHistories": {}
 }
