@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-22T02:42:07.000Z",
+  "publicUpdatedAt": "2026-12-22T06:47:40.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1316,7 +1316,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 8.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T01:00",
       "preview": "GÖT: Over 8,5 Rebounds zu 1,89.",
       "id": 26,
@@ -1329,7 +1329,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Wendell Carter Jr.",
@@ -1339,13 +1339,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 8.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T01:00",
-            "preview": "GÖT: Over 8,5 Rebounds zu 1,89."
+            "preview": "GÖT: Over 8,5 Rebounds zu 1,89.",
+            "actual": 7,
+            "pts": 15,
+            "reb": 7,
+            "ast": 2,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910161"
           }
         ]
       },
-      "actual": null
+      "actual": 7,
+      "pts": 15,
+      "reb": 7,
+      "ast": 2,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910161",
+      "note": "Da fehlten zwei Rebounds! Carter holt in 26 Minuten 7 Rebounds (1 offensiv, 6 defensiv) – 1,5 unter der 8,5, die bei dir und bei der GÖT-Line gleich war. Offensiv lief es mit 15 Punkten bei 6 von 9 aus dem Feld. Belegt sind nur 26 Minuten beim 136:103-Kantersieg der Magic gegen Sacramento; dass der klare Spielstand ihn Einsatzzeit gekostet hat, liegt nahe, ist aber eine Vermutung.",
+      "noteTranslations": {
+        "en": "Two rebounds short! Carter grabbed 7 rebounds (1 offensive, 6 defensive) in 26 minutes – 1.5 under the 8.5, the same for you and the GÖT line. On offense it went well with 15 points on 6 of 9 shooting. What is documented is just 26 minutes in the Magic's 136-103 rout of Sacramento; that the lopsided score cost him minutes is plausible but a guess.",
+        "ru": "Не хватило двух подборов! Картер за 26 минут взял 7 подборов (1 в нападении, 6 в защите) – на 1,5 меньше линии 8,5, одинаковой у тебя и у GÖT. В атаке всё было неплохо: 15 очков при 6 из 9 с игры. Факт – всего 26 минут в разгроме «Сакраменто» 136:103; то, что крупный счёт стоил ему игрового времени, вероятно, но это предположение.",
+        "es": "¡Faltaron dos rebotes! Carter capturó 7 rebotes (1 ofensivo, 6 defensivos) en 26 minutos: 1,5 por debajo del 8,5, igual para ti y para la línea GÖT. En ataque cumplió con 15 puntos y 6 de 9 de campo. Lo comprobado son solo 26 minutos en la paliza 136-103 del Magic a Sacramento; que el marcador le costara minutos es probable, pero es una suposición."
+      }
     },
     {
       "player": "Karl-Anthony Towns",
@@ -1355,7 +1370,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 40.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-22T01:00",
       "preview": "GÖT: Over 39,5 Punkte + Rebounds + Assists zu 1,89.",
       "id": 27,
@@ -1368,7 +1383,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Karl-Anthony Towns",
@@ -1378,13 +1393,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 39.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-22T01:00",
-            "preview": "GÖT: Over 39,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 39,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 47,
+            "pts": 22,
+            "reb": 19,
+            "ast": 6,
+            "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/"
           }
         ]
       },
-      "actual": null
+      "actual": 47,
+      "pts": 22,
+      "reb": 19,
+      "ast": 6,
+      "minutes": "36:25",
+      "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/",
+      "note": "Monster-Abend! Towns liefert in 36:25 Minuten 22 Punkte, 19 Rebounds und 6 Assists, zusammen 47 – 6,5 über deiner 40,5 und 7,5 über der GÖT-Line 39,5. Effizient dazu: 8 von 12 aus dem Feld, 2 von 4 Dreier, 4 von 5 Freiwürfe. Die Knicks verloren ohne Brunson trotzdem 100:107 in Cleveland.",
+      "noteTranslations": {
+        "en": "Monster night! Towns delivered 22 points, 19 rebounds and 6 assists in 36:25, 47 combined – 6.5 over your 40.5 and 7.5 over the GÖT line of 39.5. Efficient too: 8 of 12 from the field, 2 of 4 from three, 4 of 5 at the line. Without Brunson the Knicks still lost 100-107 in Cleveland.",
+        "ru": "Монструозный вечер! Таунс за 36:25 выдал 22 очка, 19 подборов и 6 передач, в сумме 47 – на 6,5 больше твоей линии 40,5 и на 7,5 больше линии GÖT 39,5. И эффективно: 8 из 12 с игры, 2 из 4 трёхочковых, 4 из 5 штрафных. Без Брансона «Никс» всё равно проиграли в Кливленде 100:107.",
+        "es": "¡Noche monstruosa! Towns firmó 22 puntos, 19 rebotes y 6 asistencias en 36:25, 47 en total: 6,5 por encima de tu 40,5 y 7,5 sobre la línea GÖT de 39,5. Y con eficiencia: 8 de 12 de campo, 2 de 4 en triples y 4 de 5 en libres. Sin Brunson, los Knicks perdieron igualmente 100-107 en Cleveland."
+      }
     },
     {
       "player": "Mikal Bridges",
@@ -1394,7 +1425,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 21.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-22T01:00",
       "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89.",
       "id": 28,
@@ -1407,7 +1438,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Mikal Bridges",
@@ -1417,13 +1448,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 21.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-22T01:00",
-            "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 21,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 25,
+            "pts": 14,
+            "reb": 6,
+            "ast": 5,
+            "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/"
           }
         ]
       },
-      "actual": null
+      "actual": 25,
+      "pts": 14,
+      "reb": 6,
+      "ast": 5,
+      "minutes": "36:20",
+      "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/",
+      "note": "Durch! Bridges kommt in 36:20 Minuten auf 14 Punkte, 6 Rebounds und 5 Assists, zusammen 25 – 3,5 über der 21,5, die bei dir und bei der GÖT-Line gleich war. Die Quote war mit 6 von 15 aus dem Feld und 2 von 8 Dreiern durchwachsen, die Breite im Stat-Sheet trug den Schein. Die Knicks verloren 100:107 in Cleveland.",
+      "noteTranslations": {
+        "en": "Cashed! Bridges posted 14 points, 6 rebounds and 5 assists in 36:20, 25 combined – 3.5 over the 21.5, the same for you and the GÖT line. His shooting was mixed at 6 of 15 from the field and 2 of 8 from three; the all-round stat line carried the ticket. The Knicks lost 100-107 in Cleveland.",
+        "ru": "Зашло! Бриджес за 36:20 набрал 14 очков, 6 подборов и 5 передач, в сумме 25 – на 3,5 больше линии 21,5, одинаковой у тебя и у GÖT. Бросок был так себе – 6 из 15 с игры и 2 из 8 трёхочковых, ставку вытянула разносторонняя статистика. «Никс» проиграли в Кливленде 100:107.",
+        "es": "¡Dentro! Bridges sumó 14 puntos, 6 rebotes y 5 asistencias en 36:20, 25 en total: 3,5 por encima del 21,5, igual para ti y para la línea GÖT. El tiro fue irregular, 6 de 15 de campo y 2 de 8 en triples; la planilla completa sostuvo la apuesta. Los Knicks perdieron 100-107 en Cleveland."
+      }
     },
     {
       "player": "OG Anunoby",
@@ -1433,7 +1480,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 27.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T01:00",
       "preview": "GÖT: Over 26,5 Punkte + Rebounds + Assists zu 1,89.",
       "id": 29,
@@ -1446,7 +1493,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "OG Anunoby",
@@ -1456,13 +1503,29 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 26.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T01:00",
-            "preview": "GÖT: Over 26,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 26,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 23,
+            "pts": 15,
+            "reb": 5,
+            "ast": 3,
+            "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/"
           }
         ]
       },
-      "actual": null
+      "actual": 23,
+      "pts": 15,
+      "reb": 5,
+      "ast": 3,
+      "minutes": "34:24",
+      "boxScore": "https://digestsports.com/nba/games/knicks-vs-cavaliers-2026-12-21/",
+      "note": "Da war deutlich Luft nach oben! Anunoby kommt in 34:24 Minuten auf 15 Punkte, 5 Rebounds und 3 Assists, zusammen 23 – 4,5 unter deiner 27,5 und 3,5 unter der GÖT-Line 26,5. Belegt: Die Spielzeit war da, aber nur 6 von 15 aus dem Feld und 3 von 9 Dreier, keine Freiwürfe. Die Knicks verloren 100:107 in Cleveland.",
+      "noteTranslations": {
+        "en": "Plenty left on the table! Anunoby had 15 points, 5 rebounds and 3 assists in 34:24, 23 combined – 4.5 under your 27.5 and 3.5 under the GÖT line of 26.5. The facts: the minutes were there, but he shot only 6 of 15 from the field and 3 of 9 from three, with no free throws. The Knicks lost 100-107 in Cleveland.",
+        "ru": "Запаса не хватило заметно! Ануноби за 34:24 набрал 15 очков, 5 подборов и 3 передачи, в сумме 23 – на 4,5 меньше твоей линии 27,5 и на 3,5 меньше линии GÖT 26,5. Факты: игровое время было, но лишь 6 из 15 с игры и 3 из 9 трёхочковых, без штрафных. «Никс» проиграли в Кливленде 100:107.",
+        "es": "¡Se quedó bastante corto! Anunoby anotó 15 puntos, 5 rebotes y 3 asistencias en 34:24, 23 en total: 4,5 por debajo de tu 27,5 y 3,5 por debajo de la línea GÖT de 26,5. Lo comprobado: tuvo minutos, pero solo 6 de 15 de campo y 3 de 9 en triples, sin tiros libres. Los Knicks perdieron 100-107 en Cleveland."
+      }
     },
     {
       "player": "Julius Randle",
@@ -1472,7 +1535,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 33.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T01:30",
       "preview": "GÖT: Over 33,5 Punkte + Rebounds + Assists zu 2,00.",
       "id": 30,
@@ -1485,7 +1548,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Julius Randle",
@@ -1495,13 +1558,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 33.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T01:30",
-            "preview": "GÖT: Over 33,5 Punkte + Rebounds + Assists zu 2,00."
+            "preview": "GÖT: Over 33,5 Punkte + Rebounds + Assists zu 2,00.",
+            "actual": 16,
+            "pts": 10,
+            "reb": 5,
+            "ast": 1,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910162"
           }
         ]
       },
-      "actual": null
+      "actual": 16,
+      "pts": 10,
+      "reb": 5,
+      "ast": 1,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910162",
+      "note": "Komplett daneben! Randle kommt in nur 22 Minuten auf 10 Punkte, 5 Rebounds und 1 Assist, zusammen 16 – 17,5 unter der 33,5, die bei dir und bei der GÖT-Line gleich war. Belegt sind die geringe Spielzeit und 4 von 10 aus dem Feld; ob der klare Spielverlauf oder etwas anderes dahintersteckt, gibt der Box Score nicht her. Die Nets gewannen 112:95 gegen Portland.",
+      "noteTranslations": {
+        "en": "Way off! Randle had just 10 points, 5 rebounds and 1 assist in only 22 minutes, 16 combined – 17.5 under the 33.5, the same for you and the GÖT line. What is documented is the low playing time and 4 of 10 shooting; whether the lopsided game or something else was behind it, the box score does not say. The Nets beat Portland 112-95.",
+        "ru": "Мимо по всем статьям! Рэндл за всего 22 минуты набрал 10 очков, 5 подборов и 1 передачу, в сумме 16 – на 17,5 меньше линии 33,5, одинаковой у тебя и у GÖT. Факт – мало игрового времени и 4 из 10 с игры; был ли причиной крупный счёт или что-то другое, из протокола не видно. «Нетс» обыграли «Портленд» 112:95.",
+        "es": "¡Muy lejos! Randle sumó solo 10 puntos, 5 rebotes y 1 asistencia en apenas 22 minutos, 16 en total: 17,5 por debajo del 33,5, igual para ti y para la línea GÖT. Lo comprobado son los pocos minutos y el 4 de 10 de campo; si se debió al marcador o a otra cosa, el box score no lo dice. Los Nets ganaron 112-95 a Portland."
+      }
     },
     {
       "player": "Julian Champagnie",
@@ -1511,7 +1589,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 9.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T02:00",
       "preview": "GÖT: Over 9,5 Punkte zu 1,59.",
       "id": 31,
@@ -1524,7 +1602,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Julian Champagnie",
@@ -1534,13 +1612,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 9.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T02:00",
-            "preview": "GÖT: Over 9,5 Punkte zu 1,59."
+            "preview": "GÖT: Over 9,5 Punkte zu 1,59.",
+            "actual": 8,
+            "pts": 8,
+            "reb": 7,
+            "ast": 4,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166"
           }
         ]
       },
-      "actual": null
+      "actual": 8,
+      "pts": 8,
+      "reb": 7,
+      "ast": 4,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166",
+      "note": "Da fehlte ein Korb! Champagnie kommt in 35 Minuten auf 8 Punkte – 1,5 unter der 9,5, die bei dir und bei der GÖT-Line gleich war. Die Minuten waren da, der Wurf nicht: 3 von 12 aus dem Feld, 2 von 10 Dreier, keine Freiwürfe; dazu 7 Rebounds und 4 Assists. Die Spurs gewannen trotzdem 118:103 gegen Milwaukee.",
+      "noteTranslations": {
+        "en": "One bucket short! Champagnie scored 8 points in 35 minutes – 1.5 under the 9.5, the same for you and the GÖT line. The minutes were there, the shot was not: 3 of 12 from the field, 2 of 10 from three, no free throws; he added 7 rebounds and 4 assists. The Spurs still beat Milwaukee 118-103.",
+        "ru": "Не хватило одного броска! Шампани за 35 минут набрал 8 очков – на 1,5 меньше линии 9,5, одинаковой у тебя и у GÖT. Минуты были, бросок нет: 3 из 12 с игры, 2 из 10 трёхочковых, без штрафных; плюс 7 подборов и 4 передачи. «Сперс» всё равно обыграли «Милуоки» 118:103.",
+        "es": "¡Faltó una canasta! Champagnie anotó 8 puntos en 35 minutos: 1,5 por debajo del 9,5, igual para ti y para la línea GÖT. Tuvo minutos, pero no tiro: 3 de 12 de campo, 2 de 10 en triples y ningún libre; sumó 7 rebotes y 4 asistencias. Los Spurs ganaron igualmente 118-103 a Milwaukee."
+      }
     },
     {
       "player": "Kel'el Ware",
@@ -1550,7 +1643,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 24.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T02:00",
       "preview": "GÖT: Over 24,5 Punkte + Rebounds + Assists zu 1,90.",
       "id": 32,
@@ -1563,7 +1656,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Kel'el Ware",
@@ -1573,13 +1666,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 24.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T02:00",
-            "preview": "GÖT: Over 24,5 Punkte + Rebounds + Assists zu 1,90."
+            "preview": "GÖT: Over 24,5 Punkte + Rebounds + Assists zu 1,90.",
+            "actual": 24,
+            "pts": 12,
+            "reb": 10,
+            "ast": 2,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166"
           }
         ]
       },
-      "actual": null
+      "actual": 24,
+      "pts": 12,
+      "reb": 10,
+      "ast": 2,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166",
+      "note": "Bitter, ein halber Punkt! Ware kommt in 25 Minuten auf 12 Punkte, 10 Rebounds und 2 Assists, zusammen 24 – nur 0,5 unter der 24,5, die bei dir und bei der GÖT-Line gleich war. Belegt ist, wo es hing: 1 von 5 Freiwürfen, bei 5 von 9 aus dem Feld. Die Bucks verloren 103:118 in San Antonio.",
+      "noteTranslations": {
+        "en": "Bitter, half a point! Ware had 12 points, 10 rebounds and 2 assists in 25 minutes, 24 combined – just 0.5 under the 24.5, the same for you and the GÖT line. The box score shows where it slipped: 1 of 5 at the line, despite 5 of 9 from the field. The Bucks lost 103-118 in San Antonio.",
+        "ru": "Обидно, полочка! Уэр за 25 минут набрал 12 очков, 10 подборов и 2 передачи, в сумме 24 – всего на 0,5 меньше линии 24,5, одинаковой у тебя и у GÖT. По протоколу видно, где не хватило: 1 из 5 штрафных при 5 из 9 с игры. «Бакс» проиграли в Сан-Антонио 103:118.",
+        "es": "¡Amargo, por medio punto! Ware sumó 12 puntos, 10 rebotes y 2 asistencias en 25 minutos, 24 en total: solo 0,5 por debajo del 24,5, igual para ti y para la línea GÖT. El box score muestra dónde se escapó: 1 de 5 en libres, con 5 de 9 de campo. Los Bucks perdieron 103-118 en San Antonio."
+      }
     },
     {
       "player": "Brayden Burries",
@@ -1589,7 +1697,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 24.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T02:00",
       "preview": "GÖT: Over 24,5 Punkte + Rebounds + Assists zu 1,89. Live gespielt, zwei Scheine bei 22bet zusammengefasst: 5 € @ 1,712 + 25 € @ 1,608 (möglicher Gewinn 48,76 €).",
       "id": 33,
@@ -1602,7 +1710,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Brayden Burries",
@@ -1612,13 +1720,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 24.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T02:00",
-            "preview": "GÖT: Over 24,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 24,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 24,
+            "pts": 18,
+            "reb": 5,
+            "ast": 1,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166"
           }
         ]
       },
-      "actual": null
+      "actual": 24,
+      "pts": 18,
+      "reb": 5,
+      "ast": 1,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910166",
+      "note": "Ganz knapp vorbei! Burries kommt in 33 Minuten auf 18 Punkte, 5 Rebounds und 1 Assist, zusammen 24 – 0,5 unter der 24,5, die bei dir und bei der GÖT-Line gleich war. Das Scoring passte mit 6 von 14 aus dem Feld, 3 von 7 Dreiern und 3 von 3 Freiwürfen, es fehlte bei den Assists. Die Bucks verloren 103:118 in San Antonio.",
+      "noteTranslations": {
+        "en": "Agonisingly close! Burries had 18 points, 5 rebounds and 1 assist in 33 minutes, 24 combined – 0.5 under the 24.5, the same for you and the GÖT line. The scoring was fine at 6 of 14 from the field, 3 of 7 from three and 3 of 3 at the line; the assists were missing. The Bucks lost 103-118 in San Antonio.",
+        "ru": "Совсем чуть-чуть! Берриз за 33 минуты набрал 18 очков, 5 подборов и 1 передачу, в сумме 24 – на 0,5 меньше линии 24,5, одинаковой у тебя и у GÖT. Очки были: 6 из 14 с игры, 3 из 7 трёхочковых и 3 из 3 штрафных, не хватило передач. «Бакс» проиграли в Сан-Антонио 103:118.",
+        "es": "¡Por un pelo! Burries sumó 18 puntos, 5 rebotes y 1 asistencia en 33 minutos, 24 en total: 0,5 por debajo del 24,5, igual para ti y para la línea GÖT. La anotación cumplió con 6 de 14 de campo, 3 de 7 en triples y 3 de 3 en libres; faltaron asistencias. Los Bucks perdieron 103-118 en San Antonio."
+      }
     },
     {
       "player": "Keaton Wagler",
@@ -1628,7 +1751,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 12.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-22T04:30",
       "preview": "GÖT: Over 12,5 Punkte zu 1,79.",
       "id": 34,
@@ -1641,7 +1764,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "Keaton Wagler",
@@ -1651,13 +1774,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 12.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-22T04:30",
-            "preview": "GÖT: Over 12,5 Punkte zu 1,79."
+            "preview": "GÖT: Over 12,5 Punkte zu 1,79.",
+            "actual": 7,
+            "pts": 7,
+            "reb": 5,
+            "ast": 2,
+            "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910168"
           }
         ]
       },
-      "actual": null
+      "actual": 7,
+      "pts": 7,
+      "reb": 5,
+      "ast": 2,
+      "boxScore": "https://www.espn.com/nba/boxscore/_/gameId/401910168",
+      "note": "Gebrauchter Abend! Wagler kommt in 31 Minuten nur auf 7 Punkte – 5,5 unter der 12,5, die bei dir und bei der GÖT-Line gleich war. Die Minuten waren da, belegt ist der Totalausfall im Wurf: 1 von 17 aus dem Feld, 0 von 9 Dreier, 5 von 7 Freiwürfe. Die Clippers gingen 88:126 gegen Denver unter.",
+      "noteTranslations": {
+        "en": "Rough night! Wagler managed only 7 points in 31 minutes – 5.5 under the 12.5, the same for you and the GÖT line. The minutes were there; what the box score shows is a shooting collapse: 1 of 17 from the field, 0 of 9 from three, 5 of 7 at the line. The Clippers were crushed 88-126 by Denver.",
+        "ru": "Неудачный вечер! Уоглер за 31 минуту набрал лишь 7 очков – на 5,5 меньше линии 12,5, одинаковой у тебя и у GÖT. Минуты были, по протоколу – полный провал в бросках: 1 из 17 с игры, 0 из 9 трёхочковых, 5 из 7 штрафных. «Клипперс» разгромно уступили «Денверу» 88:126.",
+        "es": "¡Noche para olvidar! Wagler anotó solo 7 puntos en 31 minutos: 5,5 por debajo del 12,5, igual para ti y para la línea GÖT. Tuvo minutos; lo que muestra el box score es un desplome en el tiro: 1 de 17 de campo, 0 de 9 en triples y 5 de 7 en libres. Los Clippers cayeron 88-126 ante Denver."
+      }
     }
   ],
   "openByDate": {},
