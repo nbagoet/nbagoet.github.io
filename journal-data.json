@@ -3,7 +3,7 @@
   "journalMode": "expert-nba",
   "bankrollStart": 500,
   "journalStart": "2026-12-15",
-  "publicUpdatedAt": "2026-12-22T22:53:17.000Z",
+  "publicUpdatedAt": "2026-12-23T06:44:57.000Z",
   "bets": [
     {
       "player": "Stephon Castle",
@@ -1853,7 +1853,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 33.5,
-      "status": "open",
+      "status": "loss",
       "tipoffCET": "2026-12-23T01:00",
       "preview": "GÖT: Over 32,5 Punkte + Rebounds + Assists zu 1,89.",
       "id": 36,
@@ -1866,7 +1866,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "loss",
         "legs": [
           {
             "player": "RJ Barrett",
@@ -1876,13 +1876,30 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 32.5,
-            "status": "open",
+            "status": "loss",
             "tipoffCET": "2026-12-23T01:00",
-            "preview": "GÖT: Over 32,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 32,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 17,
+            "pts": 9,
+            "reb": 5,
+            "ast": 3,
+            "minutes": "32:56",
+            "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/"
           }
         ]
       },
-      "actual": null
+      "actual": 17,
+      "pts": 9,
+      "reb": 5,
+      "ast": 3,
+      "minutes": "32:56",
+      "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/",
+      "note": "Komplett vorbei! RJ Barrett kommt in 32:56 Minuten auf 9 Punkte, 5 Rebounds und 3 Assists, zusammen 17 – 16,5 unter deinem Over 33,5 und 15,5 unter der GÖT-Line 32,5. Die Minuten waren da, belegt ist der Einbruch im Wurf: 4 von 16 aus dem Feld, 1 von 3 Dreier, kein Freiwurf. Toronto verlor 102:109 in Washington.",
+      "noteTranslations": {
+        "en": "Not even close! RJ Barrett finished with 9 points, 5 rebounds and 3 assists in 32:56 minutes, 17 combined – 16.5 under your over 33.5 and 15.5 under the GÖT line of 32.5. The minutes were there; what the box score shows is a shooting slump: 4 of 16 from the field, 1 of 3 from three, no free throws. Toronto lost 102-109 in Washington.",
+        "ru": "Совсем мимо! РДж Барретт за 32:56 минуты набрал 9 очков, 5 подборов и 3 передачи, в сумме 17 – на 16,5 меньше твоего тотала больше 33,5 и на 15,5 меньше линии GÖT 32,5. Минуты были, по протоколу – провал в бросках: 4 из 16 с игры, 1 из 3 трёхочковых, ни одного штрафного. «Торонто» проиграл в Вашингтоне 102:109.",
+        "es": "¡Ni de cerca! RJ Barrett terminó con 9 puntos, 5 rebotes y 3 asistencias en 32:56 minutos, 17 en total: 16,5 por debajo de tu over 33,5 y 15,5 por debajo de la línea GÖT de 32,5. Tuvo minutos; lo que muestra el box score es un bajón en el tiro: 4 de 16 de campo, 1 de 3 en triples y ningún tiro libre. Toronto perdió 102-109 en Washington."
+      }
     },
     {
       "player": "Immanuel Quickley",
@@ -1892,7 +1909,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 28.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-23T01:00",
       "preview": "GÖT: Over 28,5 Punkte + Rebounds + Assists zu 1,89.",
       "id": 37,
@@ -1905,7 +1922,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Immanuel Quickley",
@@ -1915,13 +1932,30 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 28.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-23T01:00",
-            "preview": "GÖT: Over 28,5 Punkte + Rebounds + Assists zu 1,89."
+            "preview": "GÖT: Over 28,5 Punkte + Rebounds + Assists zu 1,89.",
+            "actual": 49,
+            "pts": 40,
+            "reb": 3,
+            "ast": 6,
+            "minutes": "35:28",
+            "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/"
           }
         ]
       },
-      "actual": null
+      "actual": 49,
+      "pts": 40,
+      "reb": 3,
+      "ast": 6,
+      "minutes": "35:28",
+      "boxScore": "https://digestsports.com/nba/games/raptors-vs-wizards-2026-12-22/",
+      "note": "Was für eine Gala! Immanuel Quickley egalisiert in 35:28 Minuten mit 40 Punkten seinen Karrierebestwert, dazu 3 Rebounds und 6 Assists – zusammen 49, satte 20,5 über der 28,5, die bei dir und bei der GÖT-Line gleich war. Getragen hat das die Freiwurflinie mit 16 von 16, dazu 10 von 26 aus dem Feld und 4 von 11 Dreier. Für den Sieg reichte es trotzdem nicht: Toronto verlor 102:109 in Washington.",
+      "noteTranslations": {
+        "en": "What a show! Immanuel Quickley matched his career high with 40 points in 35:28 minutes, plus 3 rebounds and 6 assists – 49 combined, a whopping 20.5 above the 28.5, the same for you and the GÖT line. The free-throw line carried it at 16 of 16, along with 10 of 26 from the field and 4 of 11 from three. It still wasn't enough for the win: Toronto lost 102-109 in Washington.",
+        "ru": "Вот это бенефис! Иммануэль Квикли за 35:28 минуты повторил личный рекорд – 40 очков, плюс 3 подбора и 6 передач, в сумме 49, на целых 20,5 выше линии 28,5, одинаковой у тебя и у GÖT. Всё держалось на штрафных – 16 из 16, плюс 10 из 26 с игры и 4 из 11 трёхочковых. На победу этого не хватило: «Торонто» проиграл в Вашингтоне 102:109.",
+        "es": "¡Menudo recital! Immanuel Quickley igualó su récord personal con 40 puntos en 35:28 minutos, más 3 rebotes y 6 asistencias: 49 en total, nada menos que 20,5 por encima del 28,5, igual para ti y para la línea GÖT. Lo sostuvo la línea de tiros libres con 16 de 16, además de 10 de 26 de campo y 4 de 11 en triples. Aun así no alcanzó para ganar: Toronto perdió 102-109 en Washington."
+      }
     },
     {
       "player": "Shai Gilgeous-Alexander",
@@ -1931,7 +1965,7 @@
       "sport": "NBA",
       "operator": "Over",
       "line": 29.5,
-      "status": "open",
+      "status": "win",
       "tipoffCET": "2026-12-23T02:00",
       "preview": "GÖT: Over 29,5 Punkte zu 1,67.",
       "id": 38,
@@ -1944,7 +1978,7 @@
         "stakeLabel": "1u (Normal Stake)",
         "books": [],
         "postedTipoff": "",
-        "status": "open",
+        "status": "win",
         "legs": [
           {
             "player": "Shai Gilgeous-Alexander",
@@ -1954,13 +1988,28 @@
             "sport": "NBA",
             "operator": "Over",
             "line": 29.5,
-            "status": "open",
+            "status": "win",
             "tipoffCET": "2026-12-23T02:00",
-            "preview": "GÖT: Over 29,5 Punkte zu 1,67."
+            "preview": "GÖT: Over 29,5 Punkte zu 1,67.",
+            "actual": 31,
+            "pts": 31,
+            "reb": 2,
+            "ast": 4,
+            "boxScore": "https://nbcsports.com/fantasy/basketball/player-news/2026-12-22/gilgeous-alexander-stays-hot-with-31-2-4-3-2-line"
           }
         ]
       },
-      "actual": null
+      "actual": 31,
+      "pts": 31,
+      "reb": 2,
+      "ast": 4,
+      "boxScore": "https://nbcsports.com/fantasy/basketball/player-news/2026-12-22/gilgeous-alexander-stays-hot-with-31-2-4-3-2-line",
+      "note": "Durch, aber knapp! Shai Gilgeous-Alexander kommt auf 31 Punkte – 1,5 über der 29,5, die bei dir und bei der GÖT-Line gleich war. Aus dem Feld lief es mit 10 von 27 zäh, getragen haben ihn die Freiwürfe mit 10 von 10; dazu 2 Rebounds und 4 Assists, die Spielzeit weist die genutzte Quelle nicht aus. Der Read ging auf, das Spiel nicht: OKC verlor zu Hause 117:127 gegen Detroit.",
+      "noteTranslations": {
+        "en": "Through, but barely! Shai Gilgeous-Alexander finished with 31 points – 1.5 above the 29.5, the same for you and the GÖT line. It was a grind from the field at 10 of 27, the free throws carried him at 10 of 10; he added 2 rebounds and 4 assists, and the source used does not list his minutes. The read worked, the game did not: OKC lost 117-127 at home to Detroit.",
+        "ru": "Зашло, но впритык! Шей Гилджес-Александер набрал 31 очко – на 1,5 выше линии 29,5, одинаковой у тебя и у GÖT. С игры шло тяжело – 10 из 27, вытащили штрафные – 10 из 10; плюс 2 подбора и 4 передачи, игрового времени в использованном источнике нет. Расчёт оправдался, матч – нет: OKC проиграл дома «Детройту» 117:127.",
+        "es": "¡Entró, pero por poco! Shai Gilgeous-Alexander terminó con 31 puntos: 1,5 por encima del 29,5, igual para ti y para la línea GÖT. Le costó de campo con 10 de 27 y lo sostuvieron los tiros libres con 10 de 10; sumó 2 rebotes y 4 asistencias, y la fuente utilizada no recoge sus minutos. La lectura funcionó, el partido no: OKC perdió 117-127 en casa ante Detroit."
+      }
     }
   ],
   "openByDate": {},
